@@ -1,0 +1,27 @@
+> **Java**
+
+```System.out.printIn("www.miamidev.xyz");```
+
+> **Python**
+
+```print("www.miamidev.xyz")```
+
+> **C#**
+
+```Console.write("www.miamidev.xyz");```
+
+> **JavaScript**
+
+```document.write("www.miamidev.xyz");```
+ 
+```alert("www.miamidev.xyz");```
+
+> **PHP**
+
+```echo "www.miamidev.xyz";```
+
+> **C++**
+
+```cout << "www.miamidev.xyz";```
+
+
